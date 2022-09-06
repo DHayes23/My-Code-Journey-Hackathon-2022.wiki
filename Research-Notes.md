@@ -20,7 +20,7 @@
 ## Online Communities  
 * [Girls Who Code](https://girlswhocode.com/en-uk) - is an international non-profit organisation working to close the gender gap in technology by teaching girls computer science, bravery, and sisterhood.
 * [DV8](https://www.d-v-8.com/) - We’re a community - a place to hang out with likeminded people. Those who are facing the same challenges you are, or who’ve overcome them to get where they are today. One part training, one part job search, one part support network - peppered with fun and community spirit.
-* [Academy of Code] (https://www.theacademyofcode.com/) - Founded by software professionals in 2014, The Academy of Code’s mission is to provide the missing link in the education of primary and secondary school children in Ireland & abroad. Based in Dublin, we provide weekly online & offline coding classes to over 900 students across the country and internationally. We have only just begun our mission to transform IT education, and we look forward to welcoming you to a coding camp soon! 
+* [Academy of Code](https://www.theacademyofcode.com/) - Founded by software professionals in 2014, The Academy of Code’s mission is to provide the missing link in the education of primary and secondary school children in Ireland & abroad. Based in Dublin, we provide weekly online & offline coding classes to over 900 students across the country and internationally. We have only just begun our mission to transform IT education, and we look forward to welcoming you to a coding camp soon! 
   
 
 ## Courses
