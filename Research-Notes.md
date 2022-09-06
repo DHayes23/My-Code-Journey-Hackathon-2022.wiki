@@ -14,13 +14,16 @@
 * [Springboard](https://springboardcourses.ie/) - Springboard+ is a Government initiative offering free and heavily subsidised courses at certificate, degree, and masters level leading to qualifications in areas where there are employment opportunities in the economy.  
 * [Skillnet Ireland](https://www.skillnetireland.ie/developing-irelands-future-workforce/?gclid=Cj0KCQjw39uYBhCLARIsAD_SzMRrDktf5tba_wgTJTbDs3huDIYSKLSmtdHV1f5LBqPERnBJmS4_5p0aAs0rEALw_wcB) - funds upskilling courses for unemployed trainees nationwide – designed in partnership with enterprise – to help jobseekers acquire skills that are in demand from enterprise within the relevant sector or region.  
 * [Future in Tech](https://www.futureintech.ie/) - 9 FREE tech skills programmes to help non-tech jobseekers rapidly and easily develop new digital skills and access new job opportunities. Candidates must be at least 18 years old and be unemployed. 
+* [Coderdojo](https://coderdojo.com/tag/ireland/) - CoderDojo is a global movement of free computer coding clubs for young people.  
+
 
 
 
 ## Online Communities  
 * [Girls Who Code](https://girlswhocode.com/en-uk) - is an international non-profit organisation working to close the gender gap in technology by teaching girls computer science, bravery, and sisterhood.
 * [DV8](https://www.d-v-8.com/) - We’re a community - a place to hang out with likeminded people. Those who are facing the same challenges you are, or who’ve overcome them to get where they are today. One part training, one part job search, one part support network - peppered with fun and community spirit.
-* [Academy of Code](https://www.theacademyofcode.com/) - Founded by software professionals in 2014, The Academy of Code’s mission is to provide the missing link in the education of primary and secondary school children in Ireland & abroad. Based in Dublin, we provide weekly online & offline coding classes to over 900 students across the country and internationally. We have only just begun our mission to transform IT education, and we look forward to welcoming you to a coding camp soon! 
+* [Academy of Code](https://www.theacademyofcode.com/) - Founded by software professionals in 2014, The Academy of Code’s mission is to provide the missing link in the education of primary and secondary school children in Ireland & abroad. Based in Dublin, we provide weekly online & offline coding classes to over 900 students across the country and internationally. We have only just begun our mission to transform IT education, and we look forward to welcoming you to a coding camp soon!  
+* [We are Tech Women](https://wearetechwomen.com/tag/ida-ireland/) - WeAreTechWomen was founded in 2015 to help women working in technology to maximise their potential.  
   
 
 ## Courses
@@ -29,6 +32,7 @@
 ## Podcasts
 
 
-## Government Policy
+## Government Policy State Agencies
 * [EMPLOYMENT EQUALITY ACT 1998 (SECTION 20A) (GENDER PAY
-GAP INFORMATION) REGULATIONS 2022](https://www.irishstatutebook.ie/eli/2022/si/264/made/en/pdf) - Policy Document
+GAP INFORMATION) REGULATIONS 2022](https://www.irishstatutebook.ie/eli/2022/si/264/made/en/pdf) - Policy Document  
+* [Women in STEM](https://www.idaireland.com/latest-news/publications/women-in-stem) - AN OVERVIEW OF THE PROGRAMMES AND INITIATIVES WHICH ATTRACT, RETAIN AND PROMOTE GENDER DIVERSITY IN SCIENCE, TECHNOLOGY, ENGINEERING AND MATHEMATICS.  
