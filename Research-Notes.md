@@ -12,7 +12,7 @@
 [Code Institue](https://codeinstitute.net/ie/)
 
 ## Online Communities  
-[Girls Who Code](https://girlswhocode.com/en-uk)
+* [Girls Who Code](https://girlswhocode.com/en-uk) - is an international non-profit organisation working to close the gender gap in technology by teaching girls computer science, bravery, and sisterhood.
 
 ## Courses
 
