@@ -15,6 +15,7 @@
 * [Skillnet Ireland](https://www.skillnetireland.ie/developing-irelands-future-workforce/?gclid=Cj0KCQjw39uYBhCLARIsAD_SzMRrDktf5tba_wgTJTbDs3huDIYSKLSmtdHV1f5LBqPERnBJmS4_5p0aAs0rEALw_wcB) - funds upskilling courses for unemployed trainees nationwide – designed in partnership with enterprise – to help jobseekers acquire skills that are in demand from enterprise within the relevant sector or region.  
 * [Future in Tech](https://www.futureintech.ie/) - 9 FREE tech skills programmes to help non-tech jobseekers rapidly and easily develop new digital skills and access new job opportunities. Candidates must be at least 18 years old and be unemployed. 
 * [Coderdojo](https://coderdojo.com/tag/ireland/) - CoderDojo is a global movement of free computer coding clubs for young people.  
+* [Cyber for School Girls](https://cyberforschoolgirls.com/) - Cyber For School Girls is a non-profit organization in Ireland, our mission is to address the complex problem of closing the gender and skills gap in the Irish cybersecurity industry.
 
 
 
