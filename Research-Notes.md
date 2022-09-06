@@ -19,6 +19,8 @@
 
 ## Online Communities  
 * [Girls Who Code](https://girlswhocode.com/en-uk) - is an international non-profit organisation working to close the gender gap in technology by teaching girls computer science, bravery, and sisterhood.
+* [DV8](https://www.d-v-8.com/) - We’re a community - a place to hang out with likeminded people. Those who are facing the same challenges you are, or who’ve overcome them to get where they are today. One part training, one part job search, one part support network - peppered with fun and community spirit.  
+  
 
 ## Courses
 
