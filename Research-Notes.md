@@ -38,9 +38,19 @@
 * [DV8](https://www.d-v-8.com/) - We’re a community - a place to hang out with likeminded people. Those who are facing the same challenges you are, or who’ve overcome them to get where they are today. One part training, one part job search, one part support network - peppered with fun and community spirit.
 * [Academy of Code](https://www.theacademyofcode.com/) - Founded by software professionals in 2014, The Academy of Code’s mission is to provide the missing link in the education of primary and secondary school children in Ireland & abroad. Based in Dublin, we provide weekly online & offline coding classes to over 900 students across the country and internationally. We have only just begun our mission to transform IT education, and we look forward to welcoming you to a coding camp soon!  
 * [We are Tech Women](https://wearetechwomen.com/tag/ida-ireland/) - WeAreTechWomen was founded in 2015 to help women working in technology to maximise their potential.  
+* [Girldevelopit](https://girldevelopit.com/) - GDI is a national nonprofit organization that creates welcoming, supportive opportunities for women and non-binary adults to learn software development skills.
+* [Code First Girls] (https://codefirstgirls.com/about-us/) - Code First Girls has become the largest provider of free coding courses for women in the UK, having delivered over £54 million worth of free technology education and teaching three times as many women to code as the entire UK university undergraduate system!
+* [Women Who Code] (https://www.womenwhocode.com/) - We envision a world where women are proportionally represented as technical leaders, executives, founders, VCs, board members, and software engineers.
+* [ID Tech] (https://www.idtech.com/girls) - As the world's leading youth STEM education provider, we offer programs that prepare girls for bright futures in STEM. Programs are held online and at many of the nation's most prestigious campuses. Girls get inspired, make new friends, and build in-demand skills for college, internships, and dream careers!
   
 
 ## Courses
+
+## Bootcamps
+* [Kode with Klossy] (https://www.kodewithklossy.com/) - Kode With Klossy creates learning experiences and opportunities for young women that increase their confidence and inspire them to pursue their passions in a technology driven world.
+
+
+## Scholarships
 
 
 ## Podcasts
