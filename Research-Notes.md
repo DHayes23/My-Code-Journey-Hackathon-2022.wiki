@@ -43,6 +43,10 @@
 * [Women Who Code] (https://www.womenwhocode.com/) - We envision a world where women are proportionally represented as technical leaders, executives, founders, VCs, board members, and software engineers.
 * [ID Tech] (https://www.idtech.com/girls) - As the world's leading youth STEM education provider, we offer programs that prepare girls for bright futures in STEM. Programs are held online and at many of the nation's most prestigious campuses. Girls get inspired, make new friends, and build in-demand skills for college, internships, and dream careers!  
 * [Coding Grace](https://www.codinggrace.com/general/) - We provide diversity-friendly workshops and events in an environment for developers and aspiring developers mentored by diverse instructors from the industry.  
+* [Code Digs] (https://codedigs.com/coding-for-teens/#) - With our online coding platform, you learn to program by creating JavaScript games you can play and share. As you complete lessons you will earn dig coins, badges and other rewards. Other students can also play your shared games and give you dig coins. Live teachers are available through our online system so you get the help you need when you need it.
+* [Shecodes] (https://www.shecodes.io/) - SheCodes was started in late 2017 in Lisbon, Portugal. We teach women how to
+code in order to work towards decreasing the gender gap in the tech industry.Our founder, Matt, originally had the goal of teaching only 10 women how to
+code. However, in the first workshops, the students loved the idea of SheCodes much more than he could’ve imagined. So, what began as just an idea started to transform into an actual company.
   
 
 ## Courses
