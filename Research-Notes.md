@@ -41,7 +41,8 @@
 * [Girldevelopit](https://girldevelopit.com/) - GDI is a national nonprofit organization that creates welcoming, supportive opportunities for women and non-binary adults to learn software development skills.
 * [Code First Girls] (https://codefirstgirls.com/about-us/) - Code First Girls has become the largest provider of free coding courses for women in the UK, having delivered over £54 million worth of free technology education and teaching three times as many women to code as the entire UK university undergraduate system!
 * [Women Who Code] (https://www.womenwhocode.com/) - We envision a world where women are proportionally represented as technical leaders, executives, founders, VCs, board members, and software engineers.
-* [ID Tech] (https://www.idtech.com/girls) - As the world's leading youth STEM education provider, we offer programs that prepare girls for bright futures in STEM. Programs are held online and at many of the nation's most prestigious campuses. Girls get inspired, make new friends, and build in-demand skills for college, internships, and dream careers!
+* [ID Tech] (https://www.idtech.com/girls) - As the world's leading youth STEM education provider, we offer programs that prepare girls for bright futures in STEM. Programs are held online and at many of the nation's most prestigious campuses. Girls get inspired, make new friends, and build in-demand skills for college, internships, and dream careers!  
+* [Coding Grace](https://www.codinggrace.com/general/) - We provide diversity-friendly workshops and events in an environment for developers and aspiring developers mentored by diverse instructors from the industry.  
   
 
 ## Courses
